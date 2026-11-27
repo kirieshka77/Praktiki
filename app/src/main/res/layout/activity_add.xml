@@ -1,0 +1,13 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="@dimen/page" android:orientation="vertical">
+        <TextView android:id="@+id/heading" android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="@style/Heading" android:text="@string/form"/>
+        <com.google.android.material.textfield.TextInputLayout android:id="@+id/wordBox" style="@style/Entry" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/word">
+            <com.google.android.material.textfield.TextInputEditText android:id="@+id/word" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="text" android:singleLine="true" android:imeOptions="actionNext"/>
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.textfield.TextInputLayout android:id="@+id/translationBox" style="@style/Entry" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/translation">
+            <com.google.android.material.textfield.TextInputEditText android:id="@+id/translation" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="text" android:singleLine="true" android:imeOptions="actionDone"/>
+        </com.google.android.material.textfield.TextInputLayout>
+        <Button android:id="@+id/save" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Action" android:text="@string/save"/>
+        <Button android:id="@+id/back" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Action" android:text="@string/back"/>
+    </LinearLayout>
+</ScrollView>

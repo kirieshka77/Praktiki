@@ -1,0 +1,14 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="@dimen/page" android:orientation="vertical">
+        <TextView android:id="@+id/position" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <TextView android:id="@+id/prompt" android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="@style/Heading" android:text="@string/loading"/>
+        <com.google.android.material.textfield.TextInputLayout android:id="@+id/answerBox" style="@style/Entry" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/answer">
+            <com.google.android.material.textfield.TextInputEditText android:id="@+id/answer" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="text" android:singleLine="true" android:imeOptions="actionDone"/>
+        </com.google.android.material.textfield.TextInputLayout>
+        <TextView android:id="@+id/feedback" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <CheckBox android:id="@+id/learned" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/learned"/>
+        <Button android:id="@+id/next" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Action" android:text="@string/next"/>
+        <Button android:id="@+id/shuffle" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Action" android:text="@string/shuffle"/>
+        <Button android:id="@+id/back" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Action" android:text="@string/back"/>
+    </LinearLayout>
+</ScrollView>

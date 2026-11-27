@@ -1,0 +1,3 @@
+river	река
+forest	лес
+bridge	мост

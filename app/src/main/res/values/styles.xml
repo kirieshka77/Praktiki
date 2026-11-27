@@ -1,0 +1,8 @@
+<resources>
+    <style name="AppTheme" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</item><item name="android:windowBackground">@color/surface</item>
+    </style>
+    <style name="Heading" parent="TextAppearance.MaterialComponents.Headline5"><item name="android:textStyle">bold</item></style>
+    <style name="Action" parent="Widget.MaterialComponents.Button"><item name="android:layout_marginTop">@dimen/gap</item><item name="android:textAllCaps">false</item></style>
+    <style name="Entry" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox"><item name="android:layout_marginTop">@dimen/gap</item></style>
+</resources>

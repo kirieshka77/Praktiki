@@ -1,0 +1,6 @@
+<resources>
+    <color name="primary">#08665A</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="right">#136C3A</color>
+    <color name="wrong">#B22231</color>
+</resources>

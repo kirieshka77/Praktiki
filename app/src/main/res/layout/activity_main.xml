@@ -1,0 +1,12 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="@dimen/page" android:orientation="vertical">
+        <TextView android:id="@+id/heading" android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="@style/Heading" android:text="@string/sets"/>
+        <TextView android:id="@+id/choose" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/choose"/>
+        <Spinner android:id="@+id/deck" android:layout_width="match_parent" android:layout_height="wrap_content" android:contentDescription="@string/choose"/>
+        <TextView android:id="@+id/stats" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/loading"/>
+        <Button android:id="@+id/train" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Action" android:text="@string/train"/>
+        <Button android:id="@+id/add" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Action" android:text="@string/add"/>
+        <Button android:id="@+id/importFile" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Action" android:text="@string/imp"/>
+        <TextView android:id="@+id/importHint" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/file_hint"/>
+    </LinearLayout>
+</ScrollView>

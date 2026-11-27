@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Карточки слов</string>
+    <string name="sets">Наборы слов</string>
+    <string name="daily">На каждый день</string>
+    <string name="travel">В путешествии</string>
+    <string name="train">Тренироваться</string>
+    <string name="add">Добавить слово</string>
+    <string name="imp">Импорт из TXT</string>
+    <string name="word">Слово</string>
+    <string name="translation">Перевод</string>
+    <string name="save">Сохранить</string>
+    <string name="learned">Выучено</string>
+    <string name="shuffle">Перемешать</string>
+    <string name="next">Следующая карточка</string>
+    <string name="empty">В наборе пока нет слов</string>
+    <string name="correct">Верно</string>
+    <string name="wrong">Перевод пока не совпадает</string>
+    <string name="required">Заполните поле</string>
+    <string name="failed">Не удалось прочитать или сохранить данные</string>
+    <string name="bad_file">Нужен UTF-8 файл до 1 МБ. Каждая строка: слово и перевод через табуляцию.</string>
+    <string name="imported">Добавлено карточек: %1$d</string>
+    <string name="counts">Карточек: %1$d · Выучено: %2$d</string>
+    <string name="position">Карточка %1$d из %2$d</string>
+    <string name="back">Назад</string>
+    <string name="choose">Выберите набор</string>
+    <string name="form">Новая карточка</string>
+    <string name="answer">Введите перевод</string>
+    <string name="duplicate">Такое слово уже есть в наборе</string>
+    <string name="loading">Загрузка…</string>
+    <string name="file_hint">Для импорта используйте TXT: одна пара на строку, слово и перевод через табуляцию.</string>
+    <string name="no_picker">Выбор файла недоступен</string>
+    <string name="access_denied">Нет доступа к выбранному файлу</string>
+</resources>
