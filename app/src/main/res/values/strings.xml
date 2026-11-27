@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Фитнес-клуб</string>
+    <string name="hint">Подготовка заменяет данные учебного сценария. Проверьте начальное состояние в Database Inspector, затем выполните команды. Полный журнал доступен по тегу ROOM_LAB.</string>
+    <string name="prepare">1. Подготовить учебную базу</string>
+    <string name="run">2. Выполнить сценарий</string>
+    <string name="bench">3. Сравнить поиск на 1200 записях</string>
+</resources>
