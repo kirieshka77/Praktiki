@@ -1,0 +1,11 @@
+<resources>
+    <dimen name="pad">20dp</dimen>
+    <dimen name="gap">12dp</dimen>
+    <dimen name="corner">12dp</dimen>
+    <dimen name="icon">64dp</dimen>
+    <dimen name="heading">26sp</dimen>
+    <dimen name="body">16sp</dimen>
+    <dimen name="touch">48dp</dimen>
+    <dimen name="zero">0dp</dimen>
+    <dimen name="stroke">1dp</dimen>
+</resources>

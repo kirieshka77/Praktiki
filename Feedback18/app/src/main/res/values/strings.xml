@@ -1,0 +1,21 @@
+<resources>
+    <string name="title">Форма обратной связи</string>
+    <string name="details">Результат проверки</string>
+    <string name="name">Имя</string>
+    <string name="email">E-mail</string>
+    <string name="review">Текст отзыва</string>
+    <string name="calculate">Рассчитать</string>
+    <string name="next">Далее</string>
+    <string name="back">Назад</string>
+    <string name="share">Поделиться результатом</string>
+    <string name="counter">Символов: %1$d</string>
+    <string name="summary">Автор: %1$s\nДлина отзыва: %2$d симв.</string>
+    <string name="tip">Введите имя, e-mail со знаком @ и отзыв длиной от 10 символов.</string>
+    <string name="name_error">Введите имя.</string>
+    <string name="email_error">Введите e-mail со знаком @.</string>
+    <string name="review_error">Введите отзыв длиной не менее 10 символов.</string>
+    <string name="icon_desc">Показать подсказку по заполнению</string>
+    <string name="result_desc">Отзыв прошёл проверку</string>
+    <string name="share_type">text/plain</string>
+    <string name="no_share">Нет приложений для отправки.</string>
+</resources>

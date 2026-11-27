@@ -1,0 +1,61 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/svPage" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@+id/clContent" android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="@dimen/pad">
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="@dimen/zero"
+            android:layout_height="wrap_content"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            android:text="@string/details"
+            android:textSize="@dimen/heading"
+            android:textStyle="bold"
+            android:textColor="@color/ink"/>
+
+        <ImageView
+            android:id="@+id/ivIllustration"
+            android:layout_width="@dimen/icon"
+            android:layout_height="@dimen/icon"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvTitle"
+            android:layout_marginTop="@dimen/gap"
+            android:src="@drawable/ic_done"
+            android:scaleType="center"
+            android:contentDescription="@string/result_desc"/>
+
+        <TextView
+            android:id="@+id/tvResult"
+            android:layout_width="@dimen/zero"
+            android:layout_height="wrap_content"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/ivIllustration"
+            android:layout_marginTop="@dimen/gap"
+            android:textSize="@dimen/body"
+            android:textColor="@color/ink"
+            android:accessibilityLiveRegion="polite"/>
+
+        <android.widget.Button
+            android:id="@+id/btnShare"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvResult"
+            android:layout_marginTop="@dimen/gap"
+            style="@style/ActionButton"
+            android:text="@string/share"
+            android:onClick="onShare"/>
+
+        <android.widget.Button
+            android:id="@+id/btnBack"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/btnShare"
+            android:layout_marginTop="@dimen/gap"
+            style="@style/ActionButton"
+            android:text="@string/back"
+            android:onClick="onBack"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

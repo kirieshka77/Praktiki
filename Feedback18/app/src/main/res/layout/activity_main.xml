@@ -1,0 +1,115 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/svPage" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@+id/clContent" android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="@dimen/pad">
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="@dimen/zero"
+            android:layout_height="wrap_content"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            android:text="@string/title"
+            android:textSize="@dimen/heading"
+            android:textStyle="bold"
+            android:textColor="@color/ink"/>
+
+        <ImageView
+            android:id="@+id/ivIllustration"
+            android:layout_width="@dimen/icon"
+            android:layout_height="@dimen/icon"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvTitle"
+            android:layout_marginTop="@dimen/gap"
+            android:src="@drawable/ic_feedback"
+            android:scaleType="fitCenter"
+            android:contentDescription="@string/icon_desc"
+            android:focusable="true"/>
+
+        <EditText
+            android:id="@+id/etName"
+            android:layout_width="@dimen/zero"
+            android:layout_height="wrap_content"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/ivIllustration"
+            android:layout_marginTop="@dimen/gap"
+            android:hint="@string/name"
+            android:inputType="textPersonName"
+            android:minHeight="@dimen/touch"
+            android:singleLine="true"/>
+
+        <EditText
+            android:id="@+id/etEmail"
+            android:layout_width="@dimen/zero"
+            android:layout_height="wrap_content"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/etName"
+            android:layout_marginTop="@dimen/gap"
+            android:hint="@string/email"
+            android:inputType="textEmailAddress"
+            android:minHeight="@dimen/touch"
+            android:singleLine="true"/>
+
+        <EditText
+            android:id="@+id/etReview"
+            android:layout_width="@dimen/zero"
+            android:layout_height="wrap_content"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/etEmail"
+            android:layout_marginTop="@dimen/gap"
+            android:hint="@string/review"
+            android:inputType="textMultiLine"
+            android:minHeight="@dimen/touch"
+            android:minLines="3"
+            android:gravity="top|start"/>
+
+        <TextView
+            android:id="@+id/tvCount"
+            android:layout_width="@dimen/zero"
+            android:layout_height="wrap_content"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/etReview"
+            android:layout_marginTop="@dimen/gap"
+            android:textSize="@dimen/body"/>
+
+        <TextView
+            android:id="@+id/tvResult"
+            android:layout_width="@dimen/zero"
+            android:layout_height="wrap_content"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvCount"
+            android:layout_marginTop="@dimen/gap"
+            android:textSize="@dimen/body"
+            android:textColor="@color/ink"
+            android:accessibilityLiveRegion="polite"/>
+
+        <android.widget.Button
+            android:id="@+id/btnCalculate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintTop_toBottomOf="@id/tvResult"
+            android:layout_marginTop="@dimen/pad"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/btnNext"
+            app:layout_constraintHorizontal_chainStyle="spread_inside"
+            style="@style/ActionButton"
+            android:text="@string/calculate"
+            android:onClick="onCalculate"/>
+
+        <android.widget.Button
+            android:id="@+id/btnNext"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintTop_toBottomOf="@id/tvResult"
+            android:layout_marginTop="@dimen/pad"
+            app:layout_constraintStart_toEndOf="@id/btnCalculate"
+            app:layout_constraintEnd_toEndOf="parent"
+            style="@style/ActionButton"
+            android:text="@string/next"
+            android:onClick="onNext"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>
